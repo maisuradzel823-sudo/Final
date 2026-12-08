@@ -1,0 +1,340 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Serif Georgian", serif;
+}
+
+body{
+    background-color: #FFFFFF;
+}
+
+
+/* Header */
+
+header {
+    background-color: #74C69D;
+}
+
+.header-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 150px;
+    display: block;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+/* Mobile Header */
+
+@media (max-width: 768px) {
+
+    header nav {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+        color: white;
+        font-size: 25px;
+    }
+
+    header img {
+        width: 120px;
+    }
+}
+
+/* Footer */
+
+footer {
+    background-color: #74C69D;
+    color: white;
+}
+
+.footer-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-icon{
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+
+.copyright {
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+
+/* homepage  */
+
+.sec1 {
+    background-color: #74C69D;
+    color: #FFFFFF;
+    margin-top: 0;
+    padding: 60px 0;
+
+}
+
+.WHbut{
+    background-color: white;
+    color: black;
+}
+
+section{
+    margin: 60px 0;
+}
+
+.container {
+    max-width: 1180px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.row{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+img{
+    max-width: 100%;
+}
+
+.mb-20{
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: 0;
+    padding: 10px 20px;
+    border-radius: 5px;
+
+}
+
+.sec2 {
+    text-align: center;
+    padding: 60px 0;
+}
+
+.sec2 h4 {
+    color: #74C69D;
+}
+
+.sec2 .row {
+    justify-content: center;
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+@media (max-width: 768px) {
+    .logos {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .sec3 .row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .sec4 .row {
+        flex-direction: column;
+    }
+}
+
+.sec5 {
+    text-align: center;
+    padding: 60px 0;
+
+}
+
+.sec5 h4 {
+    color: #74C69D;
+}
+
+.sec5 .row {
+    justify-content: center;
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin: 40px 0;
+}
+
+@media (max-width: 768px) {
+    .team{
+        flex-direction: column;
+    }
+    .team img {
+        width: 80%;
+    }
+}
+
+
+
+/* Portfolio */
+
+.portfolio-title {
+    text-align: center;
+    margin: 40px;
+}
+
+.portfolio-title H4 {
+    color: #74C69D;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.portfolio-grid img {
+    width: 100%;
+    display: block;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+}
+
+/* services */
+
+.services-title{
+    text-align: center;
+    margin: 40px;
+}
+
+.servsec1 .row{
+    justify-content: center;
+}
+
+.servsecplans{
+    color: #74C69D;
+}
+
+.servsec2 .card {
+    width: 33.3%;
+    padding: 40px 30px;
+    box-shadow: 3px 4px 12px black;
+    text-align: center;
+
+}
+
+.mb-10 {
+    margin-bottom: 10px;
+}
+
+.servsec2 i {
+    color: #74C69D;
+}
+
+@media (max-width: 768px) {
+    .servsec2 .row{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .servsec2 .card {
+        width: 100%;
+    }
+}
+
+/* contact us */
+
+.contsec1 .row {
+    justify-content: center;
+    text-align: center;
+    margin: 40px;
+}
+
+.contsec2 .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.contact-form {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+input[type=text], input[type=email], input[type=messages] {
+  width: 100%;
+  padding: 15px;
+  margin: 5px 0 22px 0;
+  display: inline-block;
+  border: none;
+  background: #f1f1f1;
+}
+
+@media (max-width: 768px) {
+    .contsec2 .row {
+        flex-direction: column-reverse;    
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-map {
+        width: 100%;
+    }
+
+}
